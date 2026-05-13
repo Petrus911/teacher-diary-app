@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher's Diary - Calendar & Notes</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📚 Teacher's Digital Diary</h1>
+            <p>Schedule meetings, take notes, and organize your teaching life</p>
+        </div>
+
+        <div class="main-content">
+            <!-- Calendar Section -->
+            <div class="calendar-section">
+                <div class="calendar-nav">
+                    <button onclick="previousMonth()">◀ Previous</button>
+                    <span class="current-month" id="currentMonth">March 2026</span>
+                    <button onclick="nextMonth()">Next ▶</button>
+                </div>
+                <table class="calendar" id="calendar">
+                    <thead>
+                        <tr><th>Sun</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th></tr>
+                    </thead>
+                    <tbody id="calendarBody"></tbody>
+                </table>
+            </div>
+
+            <!-- Diary Section -->
+            <div class="diary-section">
+                <div class="selected-date" id="selectedDateDisplay">No date selected</div>
+                
+                <div class="form-group">
+                    <label>📝 Notes for this day:</label>
+                    <textarea id="notesContent" rows="6" placeholder="Write your notes here... Lesson plans, student progress, reminders..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>📅 Meetings/Schedule:</label>
+                    <div id="meetingsList"></div>
+                    <div class="add-meeting">
+                        <input type="time" id="meetingTime" placeholder="Time">
+                        <input type="text" id="meetingDesc" placeholder="Meeting description">
+                        <button onclick="addMeeting()">+ Add</button>
+                    </div>
+                </div>
+
+                <button class="save-btn" onclick="saveCurrentDay()">💾 Save Diary Entry</button>
+                <button class="export-btn" onclick="exportToPDF()">📄 Export as PDF / Print</button>
+                
+                <div id="message" class="message"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
